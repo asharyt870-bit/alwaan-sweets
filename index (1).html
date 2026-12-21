@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alwaan Sweets &amp; Bakers</title>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"><link rel="stylesheet" href="style.css"></head><body>
+<header><a class="logo" href="#home"><img src="assets/images/logo.jpg" alt="Alwaan"></a>
+<button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+<nav><a href="#home">Home</a><a href="#shop">Shop all</a><a href="#shop/Cakes">Cakes</a><a href="#shop/Sweets">Sweets</a><a href="#shop/Bakery">Bakery</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#cart">Cart (<b id="count">0</b>)</a></nav></header>
+<main>
+<section data-page="home">
+ <div class="hero"><div><h1>Mithas mein dube khushiyon ke rang</h1><p>Customized cakes, mithai and bakery favourites from Alwaan, Karachi.</p>
+ <a class="btn" href="#shop">Shop now</a> <a class="btn line wa">Order on WhatsApp</a></div>
+ <div class="photo arch"><img src="assets/images/hero.jpg" alt="Alwaan Sweets cake"></div></div>
+ <img class="banner" src="assets/images/banner.jpg" alt="Trays of Alwaan mithai">
+ <div class="wrap"><h2>Categories</h2><div class="chips" id="cats"></div><h2>Cakes collection</h2><div class="grid" id="cakes"></div>
+<h2>Sweets and bakery collection</h2><div class="grid" id="sweets"></div>
+<h2>Featured products</h2><div class="grid" id="featured"></div>
+<h2>Best sellers</h2><p class="note">A few favourites to start with.</p><div class="grid" id="best"></div></div>
+ <div class="dark"><h2>About Alwaan</h2><p>Cakes, mithai and bakery items, with two Karachi addresses.</p><a class="btn" href="#about">Read more</a></div>
+ <div class="wrap"><h2>Why choose us</h2><div class="grid why">
+<div><h3>Easy ordering</h3><p>Build your cart and send it on WhatsApp.</p></div>
+<div><h3>Confirm before you pay</h3><p>Check price, delivery and availability in chat first.</p></div>
+<div><h3>Customized cakes</h3><p>Cakes for engagements, New Year and more.</p></div></div>
+<h2>Customer testimonials</h2><p>Ordered from us? <a class="wa" data-msg="Hello Alwaan Sweets! Here is my feedback: ">Send your feedback on WhatsApp</a>.</p>
+ <h2>From our Instagram</h2><div class="grid" id="gallery"></div></div>
+</section>
+<section data-page="shop" class="wrap"><h1>Shop</h1><p class="note">Message us for prices, sizes and availability.</p>
+ <input id="search" type="search" placeholder="Search products" aria-label="Search products"><div class="chips" id="filters"></div><div class="grid" id="products"></div></section>
+<section data-page="product" class="wrap" id="detail"></section>
+<section data-page="about" class="wrap"><h1>About Alwaan Sweets</h1><p>Alwaan makes customized cakes, traditional sweets such as sohan halwa and panjeeri, and bakery items such as samosas and bread.</p></section>
+<section data-page="contact" class="wrap"><h1>Contact</h1>
+ <p><a class="wa">WhatsApp 0310 1289700</a><br><a href="https://www.instagram.com/alwaan.sweets/" target="_blank" rel="noopener">Instagram</a><br><a href="https://www.facebook.com/share/1FxffFWucd/" target="_blank" rel="noopener">Facebook</a></p>
+ <h3>Our addresses</h3><p>Plot A-130, Rafa e Aam Society, near UBL Bank, Karachi<br>Shop G-21, Blue Line Gohar Green City, Karachi</p><h3>Phone</h3><p><a href="tel:+923191395335">0319 1395335</a><br><a href="tel:+923148024492">0314 8024492</a></p><form id="contact"><input name="n" placeholder="Your name" required><textarea name="m" placeholder="Your message" required></textarea><button class="btn">Send on WhatsApp</button></form></section>
+<section data-page="cart" class="wrap"><h1>Your cart</h1><div id="items"></div></section>
+<section data-page="checkout" class="wrap"><h1>Checkout</h1><div id="summary"></div>
+ <form id="order"><input name="name" placeholder="Your name" autocomplete="name" required>
+ <input name="phone" type="tel" placeholder="Phone, e.g. 03XX XXXXXXX" pattern="[0-9+ \-]{10,16}" autocomplete="tel" required>
+ <textarea name="address" placeholder="Delivery address" autocomplete="street-address" required></textarea>
+ <p class="note">No online payment here. Your order opens in WhatsApp; press Send, and the shop confirms price, delivery and payment.</p>
+ <button class="btn">Confirm on WhatsApp</button><p id="msg" role="status"></p></form></section>
+</main>
+<footer><img src="assets/images/logo.jpg" alt="Alwaan"><p>Plot A-130, Rafa e Aam Society, near UBL Bank, Karachi<br>Shop G-21, Blue Line Gohar Green City, Karachi</p><a class="wa">0310 1289700</a></footer>
+<a class="float wa" aria-label="Chat with us on WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>Chat with us on WhatsApp</span></a>
+<script src="script.js"></script></body></html>

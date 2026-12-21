@@ -1,0 +1,51 @@
+:root{--choc:#46204a;--gold:#c9a866;--ivory:#f8f1e3;--ink:#2b2a29}
+*{box-sizing:border-box}
+body{margin:0;font:300 17px/1.6 Jost,sans-serif;background:var(--ivory);color:var(--ink)}
+h1,h2,h3,.logo{font-family:Marcellus,serif;font-weight:400;line-height:1.2}
+h1{font-size:clamp(2rem,6vw,3.8rem)}
+a{color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:14px 5%;background:var(--choc);color:#fff}
+.logo{font-size:1.5rem;text-decoration:none;color:var(--gold)}
+nav a{margin-left:24px;text-decoration:none}
+#menu{display:none;background:none;border:0;color:#fff;font-size:1.6rem}
+[data-page]{display:none}[data-page].on{display:block}
+.wrap{max-width:1150px;margin:auto;padding:32px 5%}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:60px 7%;background:var(--choc);color:#fff}
+.photo{aspect-ratio:1;background:#ead9b8 url(assets/images/art-cake.svg) center/cover;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.arch{border-radius:50% 50% 0 0/40% 40% 0 0;border:6px double var(--gold)}
+.btn{display:inline-block;padding:11px 22px;border:1px solid var(--gold);background:var(--gold);color:var(--ink);font:600 1rem Jost,sans-serif;text-decoration:none;cursor:pointer;margin:4px 0}
+.btn.line{background:none;color:inherit}
+.btn:hover{filter:brightness(1.1);box-shadow:0 4px 14px #0003}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:24px}
+.card{background:#fff;padding:12px;border-bottom:3px solid var(--gold)}
+.card:hover img{transform:scale(1.07)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.chips button{padding:8px 18px;border:1px solid var(--choc);background:none;border-radius:30px;font:inherit;cursor:pointer}
+.chips button.on{background:var(--choc);color:#fff}
+.dark{background:var(--ink);color:#fff;text-align:center;padding:50px 7%}
+input,textarea,select{width:100%;padding:12px;margin:6px 0;font:inherit;border:1px solid #bba;background:#fff;color:var(--ink)}
+form{max-width:520px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;border-bottom:1px solid #d8ccb0;padding:10px 0}
+.row input,.qty{width:80px}
+.note{font-size:.9rem;opacity:.75}
+footer{background:var(--choc);color:#fff;text-align:center;padding:36px 5% 100px}
+.float{position:fixed;right:18px;bottom:18px;z-index:9;width:60px;height:60px;border-radius:50%;background:#1faa53;display:grid;place-items:center;animation:pulse 2.5s infinite}
+.float span{position:absolute;right:70px;white-space:nowrap;background:var(--ink);color:#fff;padding:5px 10px;font-size:.85rem;opacity:0;pointer-events:none}
+.float:hover span,.float:focus span{opacity:1}
+@keyframes pulse{50%{box-shadow:0 0 0 10px #1faa5333}}
+@media(max-width:700px){#menu{display:block}nav{display:none;width:100%}nav.open{display:grid}nav a{margin:8px 0}.hero,.two{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.photo{background-size:cover}
+.float i{font-size:34px;color:#fff}
+.why>div{border-top:2px solid var(--gold)}
+header a:hover{color:var(--gold)}
+[data-page].on{animation:in .4s}
+@keyframes in{from{opacity:0}}
+@media(max-width:1000px){#menu{display:block}nav{display:none;width:100%}nav.open{display:grid}nav a{margin:8px 0}}
+.logo img{height:56px;display:block;border-radius:4px}
+footer img{width:110px;border-radius:6px}
+.banner{display:block;width:100%;max-height:640px;object-fit:cover}
+.card .photo{border-radius:120px 120px 0 0}
+.card h3{margin-bottom:0}
